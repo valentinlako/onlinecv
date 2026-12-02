@@ -32,7 +32,7 @@
 					<li><a href="/about">About</a></li>
 					<li><a href="/portfolio">Client work</a></li>
 					<li><a href="/contact">Contact</a></li>
-					<li><a href="/assets/resume/Valentin_Lako_Resume.pdf" download>Resume</a></li>
+					<li><a href="/resume">Resume</a></li>
 				</ul>
 			</nav>
 		</div>
@@ -205,7 +205,6 @@
 			<div class="wrap section-grid">
 				<div class="section-head">
 					<h2 class="section-title" id="services-title">What I do</h2>
-					<p class="intro">I build experimentation engines, not one-off tests.</p>
 				</div>
 				<div class="entries">
 					<article>
@@ -232,19 +231,34 @@
 			</div>
 		</section>
 
-		<section class="section section-mist" id="experience" aria-labelledby="experience-title">
-			<div class="wrap section-grid">
-				<div class="section-head">
-					<h2 class="section-title" id="experience-title">Experience</h2>
-					<p class="company">Scentbird (Drift)</p>
-					<p class="ui">Shopify Engineer, June 2023 to present. Remote.</p>
-					<div class="intro">
+		<section class="statement" aria-label="How I approach experimentation">
+			<div class="wrap">
+				<p>I build experimentation engines, not one&#8209;off tests.</p>
+			</div>
+		</section>
+
+		<section class="section section-ink" id="experience" aria-labelledby="experience-title">
+			<div class="wrap">
+				<div class="section-grid">
+					<div class="section-head">
+						<h2 class="section-title" id="experience-title">Experience</h2>
+						<p class="company">Scentbird (Drift)</p>
+						<p class="ui">Shopify Engineer, June 2023 to present. Remote.</p>
+					</div>
+					<div class="ink-intro">
 						<p>Scentbird is a high-volume DTC subscription brand. I am the technical lead of its experimentation program. I designed the testing stack and implemented every test myself.</p>
 						<p>The program covers the full subscription funnel, from acquisition on product pages, cart and checkout to retention in the customer portal and the cancellation flow.</p>
+						<p class="ui"><a href="https://drift.co" target="_blank" rel="noopener">drift.co</a></p>
 					</div>
-					<p class="ui"><a href="https://drift.co" target="_blank" rel="noopener">drift.co</a></p>
 				</div>
-				<div class="entries">
+				<h3 class="visually-hidden">Selected results</h3>
+				<ul class="results">
+					<li><span class="figure">133%</span><span class="label">higher conversion rate within the first year of structured experimentation</span></li>
+					<li><span class="figure">9.0%</span><span class="label">more gross profit per visitor from a pricing and offer test</span></li>
+					<li><span class="figure">68%</span><span class="label">more saved cancellations from a cancellation flow redesign</span></li>
+					<li><span class="figure">12.9%</span><span class="label">lower unsubscribe conversion from subscriber onboarding</span></li>
+				</ul>
+				<div class="ink-columns">
 					<div>
 						<h3>The stack</h3>
 						<ul class="dots">
@@ -262,13 +276,12 @@
 						</ul>
 					</div>
 					<div>
-						<h3>The results</h3>
+						<h3>The program</h3>
 						<ul class="dots">
-							<li><strong>130</strong> completed A/B tests since January 2024, with <strong>33</strong> winners (a 25% win rate).</li>
-							<li>Conversion rate up <strong>133%</strong> within the first year of structured experimentation.</li>
+							<li>130 completed A/B tests since January 2024, with 33 winners (a 25% win rate).</li>
 							<li>Yearly measured profit uplift nearly doubled in 2026, across 61 completed experiments.</li>
-							<li>Largest wins: a pricing and offer test that raised gross profit per visitor by <strong>9.0%</strong>, and a product page restructure that added <strong>8.5%</strong>.</li>
-							<li>Retention: a cancellation flow redesign increased saved cancellations by <strong>68%</strong>, and subscriber onboarding cut unsubscribe conversion by <strong>12.9%</strong>. 6 of 8 subscriber-facing tests won.</li>
+							<li>A product page restructure added 8.5%, the second largest win after the pricing and offer test.</li>
+							<li>6 of 8 subscriber-facing tests won.</li>
 						</ul>
 					</div>
 				</div>
@@ -276,23 +289,34 @@
 		</section>
 
 		<section class="section" id="products" aria-labelledby="products-title">
-			<div class="wrap section-grid">
-				<div class="section-head">
+			<div class="wrap">
+				<div class="work-head">
 					<h2 class="section-title" id="products-title">Products I built</h2>
-					<p class="intro">Outside client work, I build my own products.</p>
+					<p class="ui head-note">Outside client work, I build my own products.</p>
 				</div>
-				<div class="entries">
-					<article>
+				<article class="feature">
+					<figure class="feature-media">
+						<div class="media-card"><img src="/assets/img/products/cart-rewards.jpg" width="1236" height="692" loading="lazy" alt="Cart Rewards promotional image: Cart rewards, done right, with a sample threshold reward that adds a free item when the cart reaches 60 USD"></div>
+					</figure>
+					<div class="feature-text">
 						<div class="product-head">
 							<h3>Cart Rewards</h3>
 							<span class="status ui">Live on the Shopify App Store</span>
 						</div>
-						<p>A gift-with-purchase and AOV app. I built it solo, and it has its first paying merchant.</p>
+						<p>A gift-with-purchase and AOV app I built solo. It serves real, paying merchants, including a large store that signed up recently.</p>
 						<p>A TypeScript rules engine is shared by the storefront and the server. Three Shopify Functions in Rust handle discounts, cart validation and cart transforms. The codebase has 4,000+ automated tests.</p>
 						<p class="stack ui">Remix, Prisma, PostgreSQL, Shopify Functions in Rust</p>
 						<p class="product-link ui"><a href="https://apps.shopify.com/valotrix-cart-rewards" target="_blank" rel="noopener">View on the Shopify App Store</a></p>
-					</article>
-					<article>
+					</div>
+				</article>
+				<article class="feature feature-flip">
+					<figure class="feature-media">
+						<div class="media-card browser">
+							<div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><span class="browser-url ui">davreau.ro</span></div>
+							<img src="/assets/img/products/davreau.jpg" width="1600" height="911" loading="lazy" alt="The davreau.ro homepage in Romanian, with the headline Your whole wedding in one place next to a phone showing the guest list">
+						</div>
+					</figure>
+					<div class="feature-text">
 						<div class="product-head">
 							<h3>Da, vreau</h3>
 							<span class="status ui">Live, co-founder</span>
@@ -300,8 +324,17 @@
 						<p>A wedding planner SaaS for Romania. It covers RSVP, guest list, seating planner and budget, and it is tested with unit tests and Playwright end-to-end tests.</p>
 						<p class="stack ui">React Router 7, Prisma, PostgreSQL</p>
 						<p class="product-link ui"><a href="https://davreau.ro" target="_blank" rel="noopener">Visit davreau.ro</a></p>
-					</article>
-					<article>
+					</div>
+				</article>
+				<article class="feature">
+					<figure class="feature-media">
+						<div class="media-card tile" aria-hidden="true">
+							<span class="tile-figure">~21,000</span>
+							<span class="tile-label">Shopify apps analyzed</span>
+							<span class="tile-sub ui">900K+ reviews. Closed in 2026.</span>
+						</div>
+					</figure>
+					<div class="feature-text">
 						<div class="product-head">
 							<h3>Apps Almanac</h3>
 							<span class="status closed ui">Closed</span>
@@ -309,12 +342,12 @@
 						<p>A market intelligence SaaS for Shopify app builders. It analyzed ~21,000 apps with a Python scoring and NLP engine.</p>
 						<p>Data was served by a read-only FastAPI service and sold through a Remix web app with metered Stripe plans. The product is no longer running.</p>
 						<p class="stack ui">Python, FastAPI, Remix, Stripe</p>
-					</article>
-				</div>
+					</div>
+				</article>
 			</div>
 		</section>
 
-		<section class="section" id="ai" aria-labelledby="ai-title">
+		<section class="section section-mist" id="ai" aria-labelledby="ai-title">
 			<div class="wrap section-grid">
 				<div class="section-head">
 					<h2 class="section-title" id="ai-title">How I work with AI</h2>
@@ -353,6 +386,25 @@
 						<a class="frame" href="https://kimerleecuryl.com/" target="_blank" rel="noopener"><img src="/assets/img/portfolio/kimerleecuryl.png" width="1200" height="800" loading="lazy" alt="Collage of Kimerlee Curyl store pages featuring black and white wild horse photography"></a>
 						<figcaption><span class="name">Kimerlee Curyl</span><span class="ui">Wild horse fine art</span></figcaption>
 					</figure>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="career" aria-labelledby="career-title">
+			<div class="wrap section-grid">
+				<div class="section-head">
+					<h2 class="section-title" id="career-title">Career</h2>
+					<p class="intro">About 10 years in eCommerce, from running a Shopify store to leading an experimentation program.</p>
+				</div>
+				<div>
+					<ol class="career">
+						<li><span class="years ui">2023 to present</span><span><span class="org">Scentbird (Drift)</span><span class="role ui">Shopify Engineer</span></span></li>
+						<li><span class="years ui">2019 to present</span><span><span class="org">Valotrix Studio</span><span class="role ui">Shopify Engineer (Independent)</span></span></li>
+						<li><span class="years ui">2021 to 2024</span><span><span class="org">Empowered Ecommerce</span><span class="role ui">Senior Shopify Frontend Developer</span></span></li>
+						<li><span class="years ui">2017 to 2019</span><span><span class="org">Freelance</span><span class="role ui">Junior Web Developer</span></span></li>
+						<li><span class="years ui">2016 to 2017</span><span><span class="org">EcomRules</span><span class="role ui">Ecommerce Manager</span></span></li>
+					</ol>
+					<p class="ui career-more"><a href="/resume">Read the full resume</a></p>
 				</div>
 			</div>
 		</section>

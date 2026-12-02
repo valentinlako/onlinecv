@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Resume - Valentin Lako, Growth Engineer</title>
+	<meta name="description" content="Resume of Valentin Lako, growth engineer: experimentation systems and subscription architecture on Shopify Plus, ~10 years in eCommerce.">
+	<link rel="icon" href="/favicon.ico" type="image/x-icon">
+	<script>document.documentElement.classList.add('js');</script>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-71DSXJ1TD3"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', 'G-71DSXJ1TD3');
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..600&family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..600&display=swap">
+	<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="wordmark" href="/">Valentin Lako</a>
+			<nav class="site-nav ui" aria-label="Main">
+				<ul>
+					<li><a href="/about">About</a></li>
+					<li><a href="/portfolio">Client work</a></li>
+					<li><a href="/contact">Contact</a></li>
+					<li><a href="/resume" aria-current="page">Resume</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<div class="wrap">
+			<section class="page-head resume-head">
+				<h1>Resume</h1>
+				<p class="lede">Growth engineer. Experimentation systems and subscription architecture on Shopify Plus.</p>
+				<p class="ui resume-contact"><a href="mailto:valentin@valotrix.com">valentin@valotrix.com</a> <span>Reghin, Mureș, Romania</span> <a href="https://www.linkedin.com/in/valentin-lako/" target="_blank" rel="noopener">LinkedIn</a></p>
+				<div class="actions resume-actions">
+					<a class="button" href="/assets/resume/Valentin_Lako_Resume.pdf" download>Download PDF</a>
+					<button class="button button-quiet" type="button" data-print hidden>Print</button>
+				</div>
+			</section>
+			<div class="resume-layout">
+				<nav class="resume-nav ui" aria-label="Resume sections">
+					<ul>
+						<li><a href="#r-summary">Summary</a></li>
+						<li><a href="#r-experience">Experience</a></li>
+						<li><a href="#r-skills">Skills</a></li>
+						<li><a href="#r-education">Education</a></li>
+						<li><a href="#r-languages">Languages</a></li>
+						<li><a href="#r-projects">Notable projects</a></li>
+					</ul>
+					<p><a href="/assets/resume/Valentin_Lako_Resume.pdf" download>Download PDF</a></p>
+				</nav>
+				<div class="resume-body">
+					<section class="resume-block" aria-labelledby="r-summary">
+						<h2 class="resume-title" id="r-summary">Summary</h2>
+						<div class="prose">
+						<p>I am a growth engineer with ~10 years in eCommerce, specializing in experimentation systems and subscription architecture on Shopify Plus. At Scentbird (Drift), a high-volume subscription brand, I am the technical lead and sole implementer of the experimentation program: 130 completed experiments since January 2024, 33 shipped winners and a multi-million-dollar measured gross profit uplift, with 2026 the strongest year.</p>
+						<p>My work spans the full subscription funnel, from acquisition and conversion on product pages, cart and checkout to retention in the customer portal and cancellation flow. I also build full-stack products on my own, developed with agentic Claude Code workflows. I build experimentation engines, not one-off tests.</p>
+					</div>
+					</section>
+					<section class="resume-block" aria-labelledby="r-experience">
+						<h2 class="resume-title" id="r-experience">Experience</h2>
+						<div class="roles timeline">
+					<article class="role current">
+						<header class="role-head"><h3>Scentbird (Drift)</h3><p class="ui">Shopify Engineer. June 2023 to present. Remote.</p></header>
+						<h4>Experimentation and growth</h4>
+							<ul class="dots">
+								<li>Technical lead of the CRO program for a high-volume DTC subscription brand. I designed the experimentation stack and implemented every test myself.</li>
+								<li>Onboarded and trained three new team members on the storefront and experimentation systems, using documentation and training I wrote on architecture, experimentation process and integration patterns.</li>
+								<li>Ran the program end to end: 130 completed A/B tests since January 2024, 33 winners (a 25% win rate) and a multi-million-dollar measured gross profit uplift.</li>
+								<li>Nearly doubled yearly measured profit uplift in 2026, across 61 completed experiments.</li>
+								<li>Largest wins: a pricing and offer test that raised gross profit per visitor by 9.0%, and a product page restructure that added 8.5%.</li>
+								<li>Extended testing from acquisition into retention: a cancellation flow redesign increased saved cancellations by 68%, and subscriber onboarding cut unsubscribe conversion by 12.9%. 6 of 8 subscriber-facing tests won.</li>
+								<li>Ran experiments at every funnel stage: product pages, cart, checkout, homepage, collection pages, customer portal and cancellation flow.</li>
+								<li>Increased conversion rate by 133% within the first year of structured experimentation.</li>
+								<li>Built the experimentation stack on open-source GrowthBook, with forced variation routing, a sticky bucketing service and environment-aware staging, so several experiments can run at once.</li>
+								<li>Added a RudderStack event pipeline alongside Mixpanel, for more accurate experiment measurement than the standard Mixpanel integration allows.</li>
+								<li>Evaluated every test against several KPIs, including gross profit per visitor, subscription conversion and cancellation rate, rather than a single conversion metric.</li>
+								<li>Built an experiment registry with automated tracking callbacks across Mixpanel and Shopify Analytics (Custom Pixels), and set measurement hygiene standards.</li>
+							</ul>
+						<h4>Architecture and platform engineering</h4>
+							<ul class="dots">
+								<li>Led the migration to Adastra CLI (Vite, Tailwind, Alpine.js), replacing the legacy architecture with a modular component system. Deployments got faster and technical debt went down.</li>
+								<li>Built Alpine.js components, including interactive quizzes, dynamic cart functionality, product bundle configurators and UI elements.</li>
+								<li>Implemented a Recharge Bundles architecture for mix-and-match scent pack configurations within subscription constraints, with dynamic pricing, selling plan management and cart integration. It made new product offerings possible.</li>
+								<li>Optimized the Vite build pipeline with code splitting, dependency pre-bundling and performance-aware chunking, improving Core Web Vitals and initial load time.</li>
+							</ul>
+						<h4>Analytics and observability</h4>
+							<ul class="dots">
+								<li>Implemented analytics infrastructure with custom event queuing, UTM attribution tracking and automated payload enrichment, for consistent user identification across touchpoints.</li>
+								<li>Integrated Mixpanel product analytics with a custom event taxonomy, for data-driven decisions and faster feature validation.</li>
+								<li>Deployed Sentry error tracking with environment-aware sampling and performance monitoring, integrated into CI/CD to reduce MTTR and maintain 99%+ uptime.</li>
+							</ul>
+						<h4>Product development and operations</h4>
+							<ul class="dots">
+								<li>Delivered the complete technical implementation of a major rebrand, rebuilding the storefront with a component-based architecture.</li>
+								<li>Built an AWS Lambda middleware layer for API orchestration.</li>
+								<li>Optimized landing pages and built dedicated collection pages with the marketing team.</li>
+								<li>Created Shopify admin extensions, including a replacement flow automation that reduced manual work for the CX team.</li>
+								<li>Contributed 1,000+ commits (275K+ additions, 110K+ deletions).</li>
+							</ul>
+						<p class="ui role-link"><a href="https://drift.co" target="_blank" rel="noopener">drift.co</a></p>
+					</article>
+					<article class="role current">
+						<header class="role-head"><h3>Valotrix Studio</h3><p class="ui">Shopify Engineer (Independent). August 2019 to present. Romania.</p></header>
+							<ul class="dots">
+								<li>Delivered 50+ custom Shopify builds.</li>
+								<li>Built private Shopify applications that improved internal workflows and storefront performance.</li>
+								<li>Specialized in CRO-driven development and performance optimization.</li>
+								<li>Maintained a 100% Upwork success rate and Top Rated status.</li>
+							</ul>
+						<h4>Products built</h4>
+							<ul class="dots">
+								<li><strong>Cart Rewards</strong> (live on the Shopify App Store, with paying merchants): a gift-with-purchase and AOV app I built solo. Remix admin on Prisma and PostgreSQL, a TypeScript rules engine shared by storefront and server, and three Shopify Functions in Rust (discount, cart validation, cart transform; ~2,800 lines) across 10 app extensions. 4,000+ automated tests in 365 files, CI-verified docs, Sentry with PII scrubbing. <a href="https://apps.shopify.com/valotrix-cart-rewards" target="_blank" rel="noopener">View the app</a></li>
+								<li><strong>Apps Almanac</strong> (2026, closed): a market intelligence SaaS for Shopify app builders covering ~21,000 apps and 900K+ reviews. Scrapy crawler, Python scoring and NLP engine, read-only FastAPI service, and a Remix, Prisma, PostgreSQL and Stripe web app with metered plans. Added Claude-based review-theme summarization and a local MCP server over the API.</li>
+								<li><strong>Da, vreau</strong> (live, co-founder): a wedding planner SaaS for Romania with RSVP, guest list, seating planner and budget, on React Router 7, Prisma, PostgreSQL and Better Auth, with unit and Playwright end-to-end tests. <a href="https://davreau.ro" target="_blank" rel="noopener">davreau.ro</a></li>
+								<li><strong>Agentic engineering</strong>: I run these codebases with Claude Code, including an unattended overnight improvement loop on throwaway branches and a set of specialist review agents gated by tests and documentation checks.</li>
+							</ul>
+					</article>
+					<article class="role">
+						<header class="role-head"><h3>Empowered Ecommerce</h3><p class="ui">Senior Shopify Frontend Developer. November 2021 to January 2024. Remote.</p></header>
+							<ul class="dots">
+								<li>Delivered Shopify implementations, custom themes and functionality for established DTC brands in an agency setting.</li>
+								<li>Worked with designers and stakeholders to build creative proposals, following design best practices throughout development.</li>
+								<li>Followed SDLC practices in an Agile team, shipping fast iterations for clients and improving internal tools.</li>
+								<li>Designed and updated layouts with a focus on usability and performance, and pushed for well-documented code.</li>
+								<li>Worked with client services, sales and design teams on deadlines to deliver tested, working products.</li>
+								<li>Advised clients on project stages and iterations, best practices, user needs and technology options.</li>
+								<li>Notable projects: birdandbeanshop.com, sheridanfrench.com, missjacobslittlelearners.com, kimerleecuryl.com, azulunafoods.com, antoinette-paris.com, life-enhancement.com.</li>
+							</ul>
+					</article>
+					<article class="role">
+						<header class="role-head"><h3>Freelance</h3><p class="ui">Junior Web Developer. February 2017 to August 2019. Remote.</p></header>
+							<ul class="dots">
+								<li>Front-end website development, full time and self-employed.</li>
+								<li>Tested and reviewed website designs for responsiveness, clarity and effectiveness.</li>
+								<li>Turned designs into HTML, CSS and JavaScript with a focus on technical conversion rate optimization.</li>
+								<li>Worked with marketing teams to understand their needs and design pages that met their goals.</li>
+								<li>Scoped coding requirements for new sites, including eCommerce features, custom scripts and functionality.</li>
+							</ul>
+					</article>
+					<article class="role">
+						<header class="role-head"><h3>EcomRules</h3><p class="ui">Ecommerce Manager. February 2016 to May 2017. Remote.</p></header>
+							<ul class="dots">
+								<li>Managed business operations: financial tracking, inventory coordination, social media marketing and Shopify storefront management.</li>
+								<li>Supported eCommerce customers and built strong client relationships.</li>
+								<li>Used prior coding experience in C++, Python and MySQL to move into front-end web development.</li>
+							</ul>
+					</article>
+					</div>
+					</section>
+					<section class="resume-block" aria-labelledby="r-skills">
+						<h2 class="resume-title" id="r-skills">Skills</h2>
+						<dl class="skills">
+						<div><dt class="ui">Core expertise</dt><dd>Experimentation systems, growth engineering, subscription architecture, CRO, Shopify Plus, Shopify Functions, Checkout Extensions</dd></div>
+						<div><dt class="ui">Frontend</dt><dd>React, Remix, React Router 7, Hydrogen, Liquid, Alpine.js, TailwindCSS</dd></div>
+						<div><dt class="ui">Analytics and experimentation</dt><dd>GrowthBook, Mixpanel, RudderStack, A/B testing, measurement hygiene, Intelligems, ABTasty, VWO</dd></div>
+						<div><dt class="ui">Subscriptions and platforms</dt><dd>Recharge, Recurly, DTC</dd></div>
+						<div><dt class="ui">Backend and infrastructure</dt><dd>Node.js, TypeScript, Python, FastAPI, Rust, Prisma, PostgreSQL, Stripe, AWS Lambda, Vite, CI/CD, Sentry, Git</dd></div>
+						<div><dt class="ui">AI tooling</dt><dd>Claude Code, agentic development loops, Claude API, MCP servers</dd></div>
+						<div><dt class="ui">Collaboration</dt><dd>Jira, Confluence, GitHub, Bitbucket, Figma, Agile</dd></div>
+					</dl>
+					</section>
+					<section class="resume-block" aria-labelledby="r-education">
+						<h2 class="resume-title" id="r-education">Education</h2>
+						<p class="prose">University studies in Mechatronics. Self-taught software engineer: I worked through a computer science curriculum on my own, alongside online software engineering courses.</p>
+					</section>
+					<section class="resume-block" aria-labelledby="r-languages">
+						<h2 class="resume-title" id="r-languages">Languages</h2>
+						<p class="prose">Romanian (native), English (excellent), Spanish (beginner).</p>
+					</section>
+					<section class="resume-block" aria-labelledby="r-projects">
+						<h2 class="resume-title" id="r-projects">Notable projects</h2>
+						<ul class="project-names ui">
+						<li>drift.co</li>
+						<li>getgloci.com</li>
+						<li>anfisaskin.com</li>
+						<li>think4earth.com</li>
+						<li>ribram.ro</li>
+						<li>kimerleecuryl.com</li>
+						<li>mindfulandmodern.com</li>
+						<li>milliardbrands.com</li>
+						<li>playsmol.com</li>
+						<li>antoinette-paris.com</li>
+						<li>missjacobslittlelearners.com</li>
+						<li>houseofbrandt.com</li>
+						<li>lovelesscollective.com</li>
+						<li>sandboxacademy.com</li>
+						<li>azulunafoods.com</li>
+						<li>willowtreedecor.com</li>
+						<li>zizithelabel.com</li>
+						<li>flashcosmetics.com</li>
+						<li>brain-bean.com</li>
+						<li>steeltoestudios.com</li>
+						<li>shopimperfectcollective.com</li>
+						<li>litepink.com</li>
+						<li>hanatonic.com</li>
+						<li>momentsinpaint.com</li>
+						<li>shopkiora.com</li>
+						<li>santorejewelry.com</li>
+						<li>lilash.com</li>
+						<li>life-enhancement.com</li>
+						<li>ondrwear.com</li>
+						<li>toothfairyflylight.com</li>
+						<li>lilashpros.com</li>
+						<li>sheridanfrench.com</li>
+						<li>ruffandpurrpets.com</li>
+						<li>birdandbeanshop.com</li>
+						<li>shoppell1990.com</li>
+						<li>liliclaspe.com</li>
+						<li>meetinghouse.farm</li>
+						<li>puppygangfreshfoods.com</li>
+					</ul>
+					</section>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<footer class="site-footer ui">
+		<div class="wrap">
+			<p>&copy; <span class="year">2026</span> Valentin Lako</p>
+			<ul>
+				<li><a href="mailto:valentin@valotrix.com">valentin@valotrix.com</a></li>
+				<li><a href="https://www.linkedin.com/in/valentin-lako/" target="_blank" rel="noopener">LinkedIn</a></li>
+				<li><a href="https://github.com/valentinlako" target="_blank" rel="noopener">GitHub</a></li>
+				<li><a href="https://www.upwork.com/freelancers/~01520e351ff0df767b" target="_blank" rel="noopener">Upwork</a></li>
+			</ul>
+		</div>
+	</footer>
+	<script src="/assets/js/site.js" defer></script>
+</body>
+
+</html>
