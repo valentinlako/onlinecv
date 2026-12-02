@@ -872,6 +872,10 @@ h1, h2, h3 {
 	box-shadow: 0 1px 2px rgb(21 23 28 / 6%), 0 24px 48px -16px rgb(21 23 28 / 22%);
 }
 .media-card img { width: 100%; }
+.media-caption {
+	margin-top: 14px;
+	color: var(--graphite);
+}
 .browser-bar {
 	display: flex;
 	align-items: center;
@@ -895,33 +899,6 @@ h1, h2, h3 {
 	color: var(--graphite);
 	font-size: 12px;
 }
-.tile {
-	display: flex;
-	flex-direction: column;
-	justify-content: flex-end;
-	aspect-ratio: 16 / 9;
-	padding: clamp(28px, 4vw, 56px);
-	background: var(--mist);
-	box-shadow: none;
-	border: 1px solid #DCDFE7;
-}
-.tile-figure {
-	font-size: clamp(56px, 7vw, 112px);
-	font-weight: 300;
-	line-height: 1;
-	letter-spacing: -0.04em;
-	font-variation-settings: 'opsz' 72;
-	color: var(--accent);
-}
-.tile-label {
-	margin-top: 10px;
-	font-size: clamp(20px, 1.8vw, 26px);
-}
-.tile-sub {
-	margin-top: 8px;
-	color: var(--graphite);
-}
-
 /* Resume page layout: sticky section menu and a timeline
    ========================================================================== */
 .resume-layout {
